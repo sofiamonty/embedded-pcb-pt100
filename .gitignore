@@ -1,0 +1,12 @@
+# KiCad auto-generated
+*.kicad_prl
+fp-info-cache
+
+# KiCad backups and history
+*-backups/
+.history
+**/.history
+
+# Windows
+Thumbs.db
+desktop.ini
